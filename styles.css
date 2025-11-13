@@ -121,8 +121,9 @@ body {
 
 .date-day,
 .date-year {
+    font-family: 'Nunito', sans-serif;
     font-weight: 400;
-    font-size: 0.85rem;
+    font-size: 1rem;
     text-transform: uppercase;
     color: #666;
     letter-spacing: 2px;
@@ -151,7 +152,7 @@ body {
     font-family: 'Bodoni Moda', serif;
     font-size: 2rem;
     font-weight: 400;
-    color: #666;
+    color: #444;
     line-height: 1;
     letter-spacing: -0.5px;
 }
@@ -160,7 +161,7 @@ body {
     font-family: 'Bodoni Moda', serif;
     font-size: 1.5rem;
     font-weight: 400;
-    color: #666;
+    color: #444;
     line-height: 1;
     display: inline-flex;
     align-items: center;
@@ -170,7 +171,7 @@ body {
 .landing-location {
     font-family: 'Nunito', sans-serif;
     font-weight: 300;
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: #666;
     margin-top: 1rem;
     line-height: 1.7;
@@ -610,7 +611,12 @@ body {
 
 
     .landing-location {
-        font-size: 1rem;
+        font-size: 1.1rem;
+    }
+
+    .date-day,
+    .date-year {
+        font-size: 1.1rem;
     }
 
     .host-name,
@@ -647,7 +653,7 @@ body {
     }
 
     .event-title {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
         margin-bottom: 3rem;
     }
 
@@ -682,7 +688,7 @@ body {
 
     .date-day,
     .date-year {
-        font-size: 0.95rem;
+        font-size: 1.3rem;
     }
 
     .date-main {
@@ -695,7 +701,7 @@ body {
     }
 
     .landing-location {
-        font-size: 1.1rem;
+        font-size: 1.3rem;
     }
 
     .hosts-section,
